@@ -3,7 +3,7 @@ Creates high quality Python & Tech Cheat Sheet SVG graphics.
 """
 import os
 
-CHEAT_SHEET_DIR = "d:/Users/Bincom Training/bincom-assignment-5/media/multimedia/images"
+CHEAT_SHEET_DIR = "d:/Users/Zinolesky/Bincom Training/bincom-assignment-5/media/multimedia/images"
 os.makedirs(CHEAT_SHEET_DIR, exist_ok=True)
 
 # 1. Python Basics & Data Structures Cheat Sheet
