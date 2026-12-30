@@ -2,3 +2,14 @@
 __pycache__/
 media/multimedia/videos/*/
 .env
+
+# Virtual environments & IDEs
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Note: db.sqlite3 is intentionally tracked for read-only Vercel serverless deployment.
