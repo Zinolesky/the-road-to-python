@@ -4,7 +4,7 @@ Generates real audio podcast MP3 files using gTTS.
 import os
 from gtts import gTTS
 
-AUDIO_DIR = "d:/Users/Zinolesky/Bincom Training/bincom-assignment-5/media/multimedia/audio"
+AUDIO_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "media", "multimedia", "audio")
 os.makedirs(AUDIO_DIR, exist_ok=True)
 
 podcasts = [
