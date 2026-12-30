@@ -6,6 +6,8 @@
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952b3?style=flat&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+**Live App:** [https://the-road-to-python.vercel.app](https://the-road-to-python.vercel.app)
+
 ---
 
 ## Overview
@@ -67,10 +69,12 @@ The platform organizes content into an ordered 45-step sequential learning roadm
 ## Project Structure
 
 ```text
-bincom-assignment-5/
+the-road-to-python/
 ├── db.sqlite3                       # Pre-seeded database with 99 multimedia assets
 ├── docker-compose.yml               # Containerized deployment specification
 ├── Dockerfile                       # Production container build
+├── generate_cheatsheets.py          # SVG cheat sheet generator (repo-relative output)
+├── generate_podcasts.py             # gTTS podcast audio generator (repo-relative output)
 ├── manage.py                        # Django management command entrypoint
 ├── requirements.txt                 # Application dependencies
 ├── seed_data.py                     # 9-Phase curriculum seeder
@@ -121,8 +125,8 @@ bincom-assignment-5/
 ### 2. Local Setup
 ```bash
 # Clone the repository
-git clone https://github.com/Zinolesky/bincom-assignment-5.git
-cd bincom-assignment-5
+git clone https://github.com/Zinolesky/the-road-to-python.git
+cd the-road-to-python
 
 # Create and activate a virtual environment
 python -m venv .venv
